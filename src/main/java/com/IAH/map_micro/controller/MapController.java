@@ -71,8 +71,6 @@ public class MapController {
         List<Map<String, Object>> realtimeEvents = new ArrayList<>();
         Random random = new Random();
         List<LocalityDTO> localities = mapService.getLocalitiesWithHeatmap();
-
-        // Simular algunos eventos en tiempo real
         for (int i = 0; i < 5; i++) {
             LocalityDTO randomLocality = localities.get(random.nextInt(localities.size()));
             String[] tiposIncidente = {"Robo", "Accidente", "Altercado", "Emergencia"};
